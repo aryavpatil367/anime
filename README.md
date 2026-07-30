@@ -1,2 +1,3 @@
 # anime
 sample 
+author : arya 
